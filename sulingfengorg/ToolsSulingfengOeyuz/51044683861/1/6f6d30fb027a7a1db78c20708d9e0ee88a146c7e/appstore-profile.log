@@ -1,0 +1,8 @@
+Bundle ID 资源匹配：com.mysticforest.discovery.too -> 53APGL34J6
+签名 profile 复用：bundleId=com.mysticforest.discovery.too profile=appstore-com.mysticforest.discovery.too-20261222071649366 [id=9SHLUN55N9] uuid=1faf883f-05eb-49cd-b78d-c07c8e8ab086
+Bundle ID 资源匹配：com.mysticforest.discovery.too.BroadcastUpload -> Z2UQTX8A33
+证书查询结果：1 个 [ 'DISTRIBUTION' ]
+签名 profile 新建：bundleId=com.mysticforest.discovery.too.BroadcastUpload profile=appstore-com.mysticforest.discovery.too.BroadcastUpload-20261222112222400 [id=FXTX3V7BBN] uuid=06f2bae0-132b-458f-b8fb-7da546fe609a
+签名明细：主应用 ToolsSulingfengOeyuz (com.mysticforest.discovery.too) App ID 已注册，已有描述文件。能力匹配：App Groups（group.com.sulingfeng.wear）、Keychain Sharing
+签名明细：ToolsSulingfengOeyuz_BroadcastUpload (com.mysticforest.discovery.too.BroadcastUpload) App ID 已注册，已自动创建描述文件。能力不匹配，工程要求：App Groups（group.com.sulingfeng.wear）
+Error: 签名预检失败（1 项）：ToolsSulingfengOeyuz_BroadcastUpload (com.mysticforest.discovery.too.BroadcastUpload) App Groups 未授权：group.com.sulingfeng.wear | 签名明细：主应用 ToolsSulingfengOeyuz (com.mysticforest.discovery.too) App ID 已注册，已有描述文件。能力匹配：App Groups（group.com.sulingfeng.wear）、Keychain Sharing | 签名明细：ToolsSulingfengOeyuz_BroadcastUpload (com.mysticforest.discovery.too.BroadcastUpload) App ID 已注册，已自动创建描述文件。能力不匹配，工程要求：App Groups（group.com.sulingfeng.wear）
